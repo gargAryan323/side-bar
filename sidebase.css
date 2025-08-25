@@ -1,0 +1,94 @@
+*{
+ margin: 0;
+padding: 0;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.main_box {
+background-image: url("photo.jpg");
+background-size: cover;
+height: 52em;
+}
+
+.sidebar_menu{
+background-color: rgba(255, 255, 255, 0.3);
+width: 25%;
+height: 100%;
+position: absolute;
+left: -500px;
+}
+
+.btn_one{
+font-size: 30px;
+}
+
+.logo{
+text-align: center;
+padding-top: 0.7em;
+padding-bottom: 0.7em;
+}
+.logo a{
+text-align: center;
+font-size: 25px;
+text-decoration: none;
+color: white;
+}
+
+.btn_two {
+position: absolute;
+top: 10px;
+left: 90%;
+font-size: 30px;
+cursor: pointer;
+}
+
+.btn_two i:hover{
+color: lightblue; /* Red on hover */
+}
+
+.menu li{
+padding: 30px;
+/* border: 0.1px solid ; */
+}
+
+.menu li:hover{
+box-shadow: 0 0 6px white;
+font-size: large;
+}
+
+.menu a{
+text-decoration: none;
+color: white;
+}
+
+.menu i{
+text-decoration: none;
+color: white;
+}
+
+.main_box .social_media{
+position: relative;
+top: 7em;
+left: 4.3em;
+}
+
+.social_media a{
+color: whitesmoke;
+font-size: 20px;
+padding: 5px;
+}
+
+.social_media a:hover{
+font-size: 26px;
+color: white;
+}
+
+#check:checked ~ .sidebar_menu{
+position: absolute;
+left: 0;
+transition: left 0.5s ease-in-out;
+}
+
+#check{
+display: none;
+}  
